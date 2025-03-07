@@ -1,0 +1,1001 @@
+Age,Job Type,Monthly Income,Risk Appetite,Stocks,Cryptocurrency,Real Estate,Mutual Funds
+21,Student,15000,Low,34,23,10,33
+23,Teacher,80000,High,70,10,10,10
+42,Software Developer,125000,Low,23,13,16,48
+52,Doctor,15000,High,12,52,24,12
+46,Artist,170000,Medium,40,12,21,27
+46,Artist,185000,High,52,24,14,10
+24,Farmer,60000,High,57,11,20,12
+41,Doctor,45000,Medium,22,21,43,14
+34,Software Developer,200000,Low,10,22,13,55
+57,Teacher,45000,Low,38,18,12,32
+45,Artist,60000,High,70,10,10,10
+27,Teacher,110000,Medium,27,29,24,20
+23,Teacher,165000,Medium,19,29,33,19
+27,Private Job,115000,Medium,25,16,13,46
+58,Private Job,15000,Low,19,18,10,53
+37,Teacher,120000,High,28,46,13,13
+35,Artist,15000,Medium,34,25,27,14
+20,Student,5000,High,53,19,18,10
+20,Student,15000,Low,21,18,14,47
+33,Software Developer,60000,Low,23,32,13,32
+22,Farmer,75000,Medium,38,12,22,28
+38,Private Job,170000,Medium,10,18,21,51
+51,Farmer,60000,Low,38,11,24,27
+27,Private Job,180000,Medium,38,15,15,32
+40,Teacher,20000,High,44,16,12,28
+46,Farmer,40000,Medium,25,22,17,36
+25,Private Job,70000,Medium,37,19,26,18
+25,Teacher,150000,High,54,10,24,12
+60,Artist,20000,Low,35,22,13,30
+35,Doctor,125000,Low,31,14,20,35
+51,Software Developer,15000,High,70,10,10,10
+25,Artist,170000,High,47,19,14,20
+21,Student,10000,Low,12,18,21,49
+46,Teacher,110000,High,58,18,13,11
+29,Software Developer,15000,High,62,15,12,11
+20,Student,10000,High,70,10,10,10
+53,Farmer,10000,Medium,33,16,30,21
+31,Software Developer,75000,High,30,11,42,17
+60,Farmer,175000,Low,13,22,24,41
+51,Private Job,65000,Low,32,20,22,26
+45,Private Job,190000,High,50,18,22,10
+39,Private Job,105000,Low,24,24,13,39
+56,Software Developer,150000,High,31,43,11,15
+32,Doctor,75000,Medium,10,14,62,14
+19,Student,15000,Low,25,14,19,42
+59,Software Developer,40000,High,34,10,30,26
+21,Student,10000,Low,24,26,22,28
+48,Artist,65000,Medium,32,15,34,19
+40,Farmer,130000,Low,23,21,17,39
+33,Private Job,200000,Low,20,31,24,25
+20,Student,10000,Low,19,12,13,56
+40,Teacher,60000,High,45,25,10,20
+60,Artist,200000,Medium,31,18,39,12
+23,Farmer,185000,Low,10,15,26,49
+45,Software Developer,105000,High,34,37,11,18
+43,Farmer,70000,High,58,14,15,13
+23,Teacher,105000,Low,22,16,20,42
+45,Doctor,180000,Low,12,28,13,47
+43,Doctor,10000,High,60,10,14,16
+21,Student,10000,Low,20,32,10,38
+60,Software Developer,75000,Low,30,24,19,27
+46,Doctor,100000,Medium,40,11,13,36
+26,Private Job,155000,Low,22,17,23,38
+23,Doctor,85000,Medium,36,20,34,10
+23,Software Developer,10000,High,49,29,12,10
+49,Teacher,170000,Low,12,15,20,53
+48,Doctor,200000,Medium,14,36,26,24
+36,Private Job,35000,Low,20,24,11,45
+19,Student,10000,Medium,17,15,21,47
+49,Farmer,85000,High,29,47,12,12
+39,Artist,125000,Low,25,16,28,31
+48,Farmer,110000,Low,38,21,14,27
+43,Software Developer,10000,Medium,36,25,23,16
+30,Private Job,70000,Medium,26,22,37,15
+30,Doctor,130000,High,12,57,13,18
+32,Private Job,130000,High,39,12,28,21
+26,Software Developer,155000,Low,16,34,18,32
+38,Farmer,40000,Low,25,30,11,34
+56,Private Job,95000,Medium,25,29,22,24
+51,Farmer,175000,Medium,29,28,16,27
+18,Student,15000,High,16,24,35,25
+39,Artist,185000,Low,30,29,10,31
+27,Software Developer,75000,Medium,36,11,23,30
+52,Private Job,25000,High,17,15,50,18
+57,Farmer,35000,Medium,38,25,27,10
+49,Farmer,195000,High,38,33,17,12
+24,Software Developer,195000,Medium,21,12,12,55
+48,Teacher,155000,High,32,26,25,17
+29,Farmer,135000,Medium,16,17,26,41
+53,Private Job,140000,High,11,31,44,14
+42,Private Job,185000,Medium,29,19,34,18
+24,Teacher,60000,High,48,15,25,12
+46,Farmer,175000,High,20,23,15,42
+49,Doctor,15000,Medium,40,14,14,32
+42,Farmer,135000,High,42,29,16,13
+53,Private Job,170000,High,17,28,35,20
+48,Software Developer,155000,Medium,22,13,53,12
+56,Doctor,105000,High,30,10,18,42
+32,Artist,40000,High,22,46,11,21
+37,Private Job,15000,High,20,18,31,31
+51,Software Developer,145000,Low,32,12,11,45
+39,Software Developer,10000,High,36,15,25,24
+39,Artist,125000,High,34,18,23,25
+43,Farmer,175000,Low,16,30,22,32
+55,Artist,165000,Medium,28,17,24,31
+43,Artist,70000,Low,25,21,19,35
+53,Doctor,115000,High,50,17,19,14
+19,Student,10000,Medium,23,16,33,28
+18,Student,15000,Low,20,18,11,51
+39,Software Developer,105000,High,12,43,16,29
+30,Software Developer,170000,High,63,17,10,10
+48,Farmer,30000,Medium,38,16,29,17
+42,Software Developer,150000,Low,15,28,15,42
+22,Software Developer,45000,Low,21,17,11,51
+58,Private Job,135000,Low,28,11,13,48
+38,Artist,200000,Low,14,37,16,33
+25,Teacher,30000,Medium,27,20,37,16
+23,Teacher,50000,High,70,10,10,10
+52,Doctor,15000,High,15,49,18,18
+45,Artist,35000,Medium,28,26,19,27
+59,Artist,185000,High,45,22,21,12
+24,Teacher,45000,High,52,16,14,18
+42,Artist,10000,Low,36,22,18,24
+47,Software Developer,10000,High,48,20,20,12
+45,Teacher,75000,Low,22,24,11,43
+56,Teacher,75000,Medium,19,15,18,48
+58,Private Job,170000,Low,24,11,31,34
+32,Teacher,170000,Medium,10,21,59,10
+57,Doctor,110000,Medium,11,17,14,58
+27,Software Developer,95000,Low,31,23,13,33
+27,Doctor,185000,Medium,14,11,52,23
+58,Teacher,155000,Low,40,17,15,28
+20,Student,10000,Low,33,26,16,25
+30,Doctor,145000,High,24,41,22,13
+34,Teacher,90000,High,38,20,22,20
+30,Software Developer,40000,Low,28,31,11,30
+35,Artist,80000,High,21,50,19,10
+42,Doctor,110000,Low,19,10,23,48
+34,Farmer,55000,Medium,14,37,32,17
+58,Artist,175000,Medium,28,15,27,30
+24,Doctor,135000,Low,26,14,21,39
+44,Farmer,60000,High,20,60,10,10
+25,Farmer,95000,Medium,13,36,14,37
+24,Software Developer,175000,High,50,12,16,22
+50,Doctor,125000,Medium,25,21,21,33
+22,Doctor,200000,Medium,21,19,46,14
+45,Artist,200000,Low,19,27,27,27
+18,Student,10000,Low,36,17,22,25
+50,Software Developer,155000,High,61,17,12,10
+42,Software Developer,85000,Medium,24,23,11,42
+33,Doctor,35000,Medium,37,22,22,19
+37,Private Job,130000,High,68,10,11,11
+39,Farmer,200000,High,61,15,12,12
+59,Farmer,175000,High,38,14,32,16
+58,Software Developer,170000,High,62,17,11,10
+27,Software Developer,80000,Medium,31,24,16,29
+30,Farmer,155000,Low,39,17,20,24
+23,Software Developer,135000,High,59,12,14,15
+34,Private Job,150000,High,34,33,22,11
+19,Student,10000,Medium,18,33,13,36
+33,Private Job,120000,Medium,10,11,19,60
+36,Private Job,165000,High,60,18,12,10
+40,Artist,30000,High,65,13,11,11
+36,Software Developer,30000,High,24,41,21,14
+59,Teacher,40000,High,49,13,11,27
+18,Student,15000,High,69,10,11,10
+43,Private Job,15000,Medium,28,19,30,23
+45,Private Job,120000,Low,37,12,16,35
+35,Doctor,145000,Low,20,15,30,35
+27,Teacher,165000,Medium,19,14,22,45
+50,Teacher,90000,Medium,28,15,34,23
+33,Teacher,65000,High,28,38,20,14
+50,Farmer,185000,High,63,12,12,13
+51,Teacher,35000,Medium,23,19,32,26
+33,Artist,110000,High,59,17,14,10
+22,Farmer,90000,High,14,52,12,22
+60,Farmer,55000,Low,30,16,14,40
+19,Student,10000,High,26,41,12,21
+18,Student,15000,Low,10,27,18,45
+23,Private Job,115000,Low,32,12,17,39
+47,Private Job,185000,High,16,24,31,29
+34,Software Developer,120000,Medium,30,11,10,49
+30,Artist,170000,Low,33,24,20,23
+37,Artist,55000,Medium,14,18,33,35
+33,Software Developer,30000,Low,27,15,18,40
+35,Farmer,100000,Low,15,15,31,39
+32,Private Job,180000,High,25,14,43,18
+19,Student,5000,High,28,20,40,12
+50,Farmer,155000,High,28,51,10,11
+49,Software Developer,35000,High,58,18,11,13
+25,Doctor,180000,Low,22,28,11,39
+20,Student,10000,Medium,28,30,10,32
+34,Teacher,170000,Low,21,19,13,47
+22,Farmer,40000,High,21,34,35,10
+58,Private Job,155000,High,41,24,21,14
+54,Doctor,165000,High,15,45,13,27
+57,Doctor,60000,Low,15,14,20,51
+58,Private Job,65000,Low,35,18,22,25
+40,Software Developer,30000,High,27,42,17,14
+49,Farmer,20000,High,56,22,10,12
+20,Student,15000,Low,30,30,19,21
+59,Artist,190000,Low,17,33,20,30
+20,Student,15000,Medium,30,30,20,20
+27,Software Developer,55000,Low,21,31,18,30
+33,Farmer,95000,High,51,11,23,15
+19,Student,15000,Medium,25,15,27,33
+27,Teacher,65000,High,42,36,10,12
+35,Artist,170000,Low,13,37,16,34
+23,Software Developer,160000,High,10,54,20,16
+27,Farmer,40000,Low,27,19,23,31
+36,Software Developer,165000,Medium,25,14,12,49
+25,Farmer,150000,Low,31,29,12,28
+50,Private Job,15000,High,10,49,29,12
+27,Software Developer,155000,Medium,18,23,24,35
+56,Artist,75000,Low,11,38,24,27
+38,Teacher,20000,Low,31,24,20,25
+21,Student,15000,Medium,15,12,60,13
+43,Doctor,20000,Medium,21,18,46,15
+43,Teacher,195000,High,56,19,12,13
+51,Private Job,120000,Low,15,24,22,39
+48,Teacher,95000,Low,23,11,33,33
+59,Artist,165000,High,14,19,53,14
+42,Farmer,35000,High,49,22,12,17
+44,Private Job,105000,High,32,20,17,31
+47,Doctor,100000,Medium,17,32,20,31
+24,Software Developer,120000,High,30,32,15,23
+28,Farmer,40000,High,27,51,12,10
+42,Software Developer,130000,High,45,17,14,24
+37,Private Job,160000,Low,22,13,13,52
+49,Private Job,200000,Medium,36,26,20,18
+28,Doctor,110000,Medium,32,23,26,19
+19,Student,15000,High,50,13,19,18
+58,Doctor,160000,High,40,19,11,30
+33,Teacher,55000,Medium,33,28,12,27
+23,Private Job,30000,Low,19,23,16,42
+24,Farmer,100000,Low,19,28,22,31
+53,Artist,35000,Low,24,30,19,27
+60,Farmer,10000,Low,35,18,10,37
+42,Doctor,110000,High,31,35,24,10
+29,Teacher,10000,High,14,29,19,38
+30,Software Developer,110000,Low,23,22,20,35
+60,Doctor,15000,Low,10,12,11,67
+47,Private Job,165000,Low,15,14,19,52
+33,Teacher,100000,High,20,14,16,50
+36,Artist,125000,Medium,26,11,34,29
+25,Artist,145000,High,15,23,43,19
+38,Teacher,195000,Medium,21,34,21,24
+58,Doctor,110000,Low,11,13,21,55
+45,Teacher,50000,Medium,35,16,16,33
+22,Farmer,160000,Medium,14,27,18,41
+56,Artist,105000,Low,40,25,12,23
+55,Private Job,85000,Low,20,11,15,54
+46,Farmer,190000,Low,38,23,18,21
+38,Teacher,135000,High,35,16,31,18
+21,Student,15000,Low,19,33,22,26
+39,Software Developer,20000,High,60,20,10,10
+33,Doctor,130000,Low,32,20,13,35
+36,Doctor,125000,Low,19,14,28,39
+52,Software Developer,160000,Medium,14,37,21,28
+20,Student,5000,Medium,34,16,36,14
+21,Student,10000,High,41,13,31,15
+56,Artist,155000,Medium,24,15,34,27
+59,Farmer,95000,Low,30,30,18,22
+20,Student,15000,Low,20,28,19,33
+35,Artist,120000,Medium,10,24,15,51
+41,Private Job,120000,Low,16,16,34,34
+60,Private Job,140000,High,51,20,10,19
+25,Private Job,160000,Medium,14,17,33,36
+50,Teacher,45000,High,39,25,24,12
+54,Software Developer,50000,High,50,10,26,14
+49,Teacher,100000,High,64,11,11,14
+42,Teacher,195000,High,16,44,16,24
+49,Private Job,180000,Low,26,11,16,47
+26,Doctor,45000,High,50,20,16,14
+53,Doctor,40000,Low,28,25,21,26
+25,Farmer,200000,Low,39,18,17,26
+28,Private Job,185000,High,17,52,12,19
+52,Software Developer,200000,Low,30,12,19,39
+53,Artist,70000,Low,15,28,25,32
+60,Artist,130000,High,23,37,19,21
+25,Software Developer,95000,High,29,45,11,15
+43,Teacher,100000,Medium,36,19,32,13
+18,Student,5000,Medium,27,29,16,28
+53,Doctor,95000,Medium,34,22,10,34
+32,Farmer,150000,Medium,28,24,33,15
+23,Teacher,25000,Medium,11,19,16,54
+18,Student,10000,Medium,35,25,20,20
+53,Private Job,25000,Medium,10,31,24,35
+31,Doctor,90000,Medium,40,23,14,23
+57,Farmer,55000,Low,14,20,23,43
+35,Software Developer,50000,Low,17,14,34,35
+20,Student,10000,High,36,20,23,21
+51,Software Developer,195000,Medium,13,25,51,11
+52,Software Developer,20000,High,15,17,48,20
+51,Teacher,100000,High,54,22,10,14
+21,Student,5000,Medium,33,26,24,17
+60,Private Job,10000,High,21,10,23,46
+54,Doctor,75000,High,59,12,10,19
+23,Software Developer,50000,Low,20,15,18,47
+43,Farmer,55000,High,33,22,31,14
+22,Artist,65000,Medium,39,14,18,29
+44,Private Job,185000,Low,23,27,14,36
+32,Farmer,190000,Medium,15,17,53,15
+59,Software Developer,105000,High,61,16,12,11
+35,Farmer,75000,Medium,11,36,18,35
+27,Private Job,180000,Medium,31,18,37,14
+58,Artist,130000,Medium,28,18,22,32
+27,Artist,110000,Medium,22,18,28,32
+42,Artist,190000,High,14,29,14,43
+51,Private Job,120000,Medium,30,27,21,22
+47,Teacher,75000,Medium,22,27,28,23
+27,Artist,15000,High,14,56,10,20
+30,Teacher,65000,Medium,12,38,15,35
+41,Software Developer,160000,Medium,29,23,36,12
+25,Doctor,180000,Medium,29,20,12,39
+42,Doctor,140000,Low,10,39,13,38
+29,Private Job,35000,Low,38,15,22,25
+23,Artist,130000,High,30,32,13,25
+55,Artist,65000,High,24,30,36,10
+30,Private Job,110000,Low,32,17,19,32
+32,Software Developer,65000,Low,24,28,12,36
+23,Artist,160000,Low,37,18,10,35
+45,Artist,160000,Medium,15,11,59,15
+20,Student,5000,High,43,24,20,13
+24,Doctor,125000,Medium,10,31,34,25
+47,Software Developer,75000,Medium,23,18,16,43
+31,Doctor,30000,Low,10,14,34,42
+56,Teacher,25000,Medium,28,21,26,25
+24,Private Job,45000,Medium,20,28,10,42
+39,Doctor,185000,Low,14,13,19,54
+33,Teacher,55000,High,65,10,14,11
+57,Private Job,85000,Low,10,20,24,46
+22,Artist,130000,Low,31,19,15,35
+23,Artist,170000,Low,35,18,22,25
+22,Teacher,160000,Low,10,17,10,63
+19,Student,5000,Medium,30,16,32,22
+46,Farmer,20000,Medium,10,10,56,24
+41,Teacher,65000,Medium,33,27,23,17
+54,Farmer,30000,Low,17,35,14,34
+54,Doctor,145000,High,43,22,25,10
+45,Private Job,35000,High,24,19,14,43
+39,Software Developer,135000,High,45,23,16,16
+34,Software Developer,175000,Medium,18,27,35,20
+34,Private Job,165000,High,66,14,10,10
+35,Artist,160000,High,43,29,11,17
+50,Farmer,130000,Medium,31,19,38,12
+27,Farmer,120000,Medium,31,14,35,20
+39,Doctor,55000,Medium,31,29,28,12
+18,Student,10000,High,11,65,13,11
+23,Doctor,110000,Low,25,17,17,41
+50,Doctor,105000,Medium,16,17,39,28
+35,Private Job,115000,Low,13,22,11,54
+22,Private Job,120000,Low,11,39,19,31
+26,Teacher,150000,High,54,26,10,10
+57,Doctor,40000,High,63,11,13,13
+49,Teacher,100000,High,15,48,14,23
+42,Farmer,150000,Medium,39,15,26,20
+28,Doctor,130000,Low,26,31,20,23
+39,Doctor,60000,Low,13,20,32,35
+31,Software Developer,200000,High,48,21,10,21
+30,Farmer,170000,Medium,31,19,12,38
+21,Student,15000,High,25,54,11,10
+46,Farmer,85000,Low,27,10,27,36
+32,Teacher,90000,Low,11,27,10,52
+54,Private Job,160000,High,57,10,14,19
+20,Student,15000,High,43,17,29,11
+18,Student,5000,High,56,14,16,14
+56,Doctor,145000,High,57,13,11,19
+25,Teacher,200000,High,45,13,11,31
+29,Private Job,115000,Low,33,28,11,28
+57,Teacher,60000,Medium,28,11,32,29
+41,Doctor,90000,Low,38,12,23,27
+28,Farmer,70000,Medium,14,37,13,36
+32,Software Developer,185000,Medium,33,24,32,11
+53,Software Developer,30000,Medium,34,12,13,41
+36,Teacher,60000,Medium,31,23,22,24
+29,Artist,20000,High,29,36,24,11
+50,Software Developer,195000,Low,30,16,14,40
+53,Artist,110000,Low,15,27,21,37
+56,Farmer,15000,Low,13,32,12,43
+43,Farmer,15000,Medium,30,20,23,27
+19,Student,15000,Medium,40,16,13,31
+53,Doctor,20000,Medium,21,13,12,54
+43,Private Job,145000,High,13,13,57,17
+53,Private Job,195000,High,19,16,15,50
+30,Software Developer,25000,Medium,31,18,22,29
+25,Teacher,135000,Low,37,20,13,30
+39,Farmer,75000,Low,16,29,24,31
+22,Doctor,55000,High,32,22,13,33
+37,Artist,100000,High,41,20,24,15
+49,Artist,35000,High,18,48,20,14
+25,Artist,135000,High,34,17,22,27
+42,Farmer,135000,Medium,22,25,22,31
+44,Doctor,160000,Medium,22,33,33,12
+23,Teacher,35000,Medium,38,11,37,14
+43,Software Developer,145000,High,22,16,36,26
+23,Teacher,165000,Low,35,12,15,38
+55,Teacher,100000,High,24,12,43,21
+54,Private Job,160000,Low,15,22,26,37
+27,Software Developer,15000,Low,26,27,14,33
+50,Artist,50000,High,14,65,10,11
+18,Student,5000,Medium,32,13,39,16
+22,Farmer,35000,Low,20,33,16,31
+59,Private Job,130000,Medium,36,22,15,27
+49,Farmer,20000,Low,38,20,16,26
+23,Teacher,125000,High,35,27,25,13
+46,Teacher,90000,Low,15,19,10,56
+19,Student,15000,Low,33,24,15,28
+55,Farmer,150000,Low,28,28,11,33
+29,Doctor,85000,Low,23,18,12,47
+39,Software Developer,30000,High,50,16,10,24
+52,Doctor,25000,Low,15,34,10,41
+60,Farmer,145000,High,23,22,29,26
+60,Software Developer,80000,High,26,34,27,13
+42,Private Job,185000,Low,20,31,23,26
+55,Software Developer,65000,High,61,15,11,13
+41,Artist,80000,Medium,30,23,11,36
+28,Doctor,175000,Low,25,19,27,29
+38,Private Job,70000,Low,21,16,27,36
+57,Private Job,190000,High,39,23,28,10
+22,Teacher,140000,High,54,13,20,13
+20,Student,5000,Medium,11,27,48,14
+19,Student,15000,High,54,24,12,10
+21,Student,5000,High,61,12,15,12
+41,Doctor,145000,Medium,28,22,28,22
+26,Teacher,55000,Medium,20,29,34,17
+29,Artist,155000,High,42,25,16,17
+29,Artist,105000,Medium,35,27,27,11
+53,Artist,95000,High,34,26,11,29
+55,Doctor,120000,Low,20,14,11,55
+40,Farmer,30000,Low,15,21,10,54
+37,Teacher,95000,Medium,15,37,25,23
+36,Teacher,150000,High,26,26,37,11
+24,Private Job,145000,High,40,34,10,16
+57,Doctor,15000,Medium,18,24,35,23
+43,Doctor,120000,High,69,11,10,10
+41,Private Job,85000,High,18,34,34,14
+53,Software Developer,95000,Low,34,26,15,25
+49,Doctor,115000,Low,11,15,17,57
+40,Software Developer,50000,Low,17,22,18,43
+44,Farmer,50000,Medium,34,27,17,22
+45,Software Developer,110000,High,42,24,19,15
+38,Doctor,15000,Low,32,17,24,27
+29,Farmer,15000,Medium,21,34,23,22
+18,Student,10000,Medium,18,17,51,14
+45,Farmer,70000,High,64,10,14,12
+57,Private Job,140000,Low,29,21,11,39
+40,Artist,75000,Medium,25,19,20,36
+55,Doctor,125000,Medium,40,12,13,35
+35,Private Job,40000,Medium,33,18,15,34
+59,Software Developer,40000,High,56,16,15,13
+25,Farmer,115000,Low,19,12,17,52
+56,Teacher,110000,High,37,13,26,24
+22,Teacher,120000,Low,23,13,10,54
+38,Software Developer,180000,Low,15,32,25,28
+48,Doctor,85000,High,23,52,10,15
+30,Doctor,155000,Low,36,18,22,24
+51,Farmer,110000,Medium,38,26,12,24
+54,Private Job,25000,Low,20,11,19,50
+43,Private Job,160000,High,14,57,13,16
+23,Teacher,160000,Medium,21,32,23,24
+20,Student,10000,Low,22,16,25,37
+57,Software Developer,140000,High,11,45,17,27
+32,Teacher,55000,High,46,18,24,12
+25,Doctor,190000,Medium,39,21,30,10
+60,Farmer,25000,High,65,11,13,11
+40,Software Developer,170000,Low,23,31,19,27
+47,Doctor,65000,Medium,18,29,20,33
+38,Farmer,105000,High,30,16,41,13
+57,Software Developer,95000,Medium,33,10,40,17
+31,Artist,165000,Medium,36,25,23,16
+46,Software Developer,60000,High,59,10,10,21
+58,Software Developer,200000,High,43,17,11,29
+19,Student,10000,Low,16,11,29,44
+31,Software Developer,30000,High,20,10,38,32
+36,Doctor,140000,High,47,10,17,26
+21,Student,10000,Low,12,28,30,30
+18,Student,10000,Low,30,15,24,31
+59,Teacher,135000,Medium,26,31,15,28
+25,Teacher,95000,Medium,27,15,44,14
+47,Artist,190000,Medium,11,14,50,25
+51,Private Job,15000,Medium,18,33,19,30
+31,Doctor,90000,High,43,12,11,34
+56,Farmer,130000,Medium,28,18,38,16
+57,Doctor,200000,Low,11,28,15,46
+41,Artist,170000,Medium,35,13,38,14
+50,Farmer,40000,Low,26,28,12,34
+47,Private Job,20000,Low,20,35,15,30
+18,Student,15000,Medium,38,21,29,12
+53,Software Developer,30000,Medium,22,25,10,43
+59,Farmer,180000,High,44,33,11,12
+44,Software Developer,140000,Low,13,34,26,27
+21,Student,10000,High,46,15,18,21
+24,Software Developer,185000,High,15,53,20,12
+22,Doctor,175000,Low,18,25,13,44
+37,Software Developer,60000,High,55,14,11,20
+39,Farmer,110000,High,42,26,20,12
+33,Private Job,185000,Medium,23,32,35,10
+47,Private Job,195000,Medium,19,11,45,25
+43,Artist,20000,Medium,36,22,15,27
+34,Farmer,125000,Medium,14,23,15,48
+51,Software Developer,45000,Low,26,29,13,32
+36,Doctor,165000,Medium,18,16,14,52
+43,Software Developer,165000,Medium,40,25,23,12
+38,Private Job,200000,Low,17,10,18,55
+18,Student,5000,Medium,28,12,35,25
+39,Doctor,175000,High,49,14,17,20
+23,Artist,170000,Low,26,12,26,36
+52,Artist,120000,Medium,37,14,23,26
+18,Student,10000,High,35,33,11,21
+39,Private Job,150000,Low,21,25,24,30
+42,Farmer,45000,Medium,20,20,24,36
+25,Software Developer,165000,Low,32,14,17,37
+34,Farmer,70000,Low,27,12,28,33
+28,Farmer,110000,Medium,28,28,22,22
+30,Teacher,145000,Low,28,25,13,34
+18,Student,15000,Low,16,23,23,38
+54,Private Job,170000,Low,13,26,26,35
+58,Artist,25000,Medium,21,17,26,36
+46,Farmer,180000,Low,25,21,12,42
+45,Software Developer,80000,High,48,14,25,13
+37,Private Job,130000,Low,24,13,13,50
+51,Farmer,85000,Low,30,28,15,27
+54,Farmer,90000,Low,19,24,13,44
+43,Teacher,85000,High,36,30,21,13
+39,Software Developer,140000,Low,38,14,22,26
+29,Software Developer,40000,Low,14,25,26,35
+32,Software Developer,135000,Medium,16,23,19,42
+53,Doctor,25000,High,25,38,22,15
+21,Student,5000,Medium,33,27,24,16
+26,Artist,125000,Medium,22,10,35,33
+36,Software Developer,145000,Low,40,16,16,28
+59,Farmer,170000,High,24,16,25,35
+43,Farmer,185000,High,60,16,14,10
+39,Artist,135000,Low,39,18,16,27
+53,Doctor,40000,Medium,40,23,27,10
+50,Private Job,185000,Medium,24,26,35,15
+57,Software Developer,100000,Medium,39,22,17,22
+19,Student,15000,Low,37,17,16,30
+18,Student,5000,Medium,27,12,43,18
+47,Private Job,185000,Low,14,11,13,62
+55,Teacher,195000,Low,12,15,30,43
+35,Teacher,150000,High,41,17,22,20
+58,Software Developer,190000,Low,12,23,24,41
+24,Private Job,55000,High,19,59,12,10
+20,Student,15000,Low,29,24,19,28
+20,Student,5000,Medium,27,22,38,13
+28,Private Job,160000,Low,12,18,30,40
+50,Artist,30000,High,65,13,11,11
+57,Farmer,55000,Low,28,31,19,22
+51,Artist,65000,High,25,12,18,45
+22,Private Job,195000,High,29,38,20,13
+20,Student,10000,High,29,42,11,18
+34,Software Developer,75000,Medium,15,14,19,52
+45,Farmer,175000,Low,39,14,18,29
+22,Doctor,95000,High,59,18,10,13
+45,Doctor,165000,High,55,16,15,14
+40,Teacher,195000,Medium,35,10,11,44
+24,Farmer,150000,Low,38,13,16,33
+41,Farmer,165000,Low,15,20,26,39
+57,Teacher,190000,High,52,18,15,15
+57,Doctor,10000,Medium,26,27,32,15
+21,Student,10000,High,55,20,15,10
+34,Private Job,10000,Medium,21,32,30,17
+50,Farmer,195000,Medium,14,26,11,49
+39,Doctor,180000,High,36,30,10,24
+48,Artist,190000,Low,27,26,17,30
+37,Artist,30000,Medium,32,18,18,32
+60,Teacher,155000,High,12,61,13,14
+40,Software Developer,10000,Low,35,17,20,28
+40,Private Job,150000,Medium,25,31,24,20
+49,Artist,60000,Medium,27,15,27,31
+47,Software Developer,90000,High,67,13,10,10
+34,Doctor,105000,Low,23,17,18,42
+55,Software Developer,165000,Low,29,21,18,32
+21,Student,5000,Medium,40,21,15,24
+23,Doctor,155000,Medium,24,15,34,27
+50,Teacher,190000,Medium,27,29,29,15
+18,Student,15000,High,14,32,22,32
+20,Student,5000,Low,12,34,11,43
+43,Artist,120000,Medium,39,13,10,38
+57,Private Job,75000,Low,23,18,13,46
+50,Teacher,40000,Low,38,21,15,26
+46,Software Developer,180000,High,50,15,10,25
+58,Artist,10000,High,22,18,29,31
+51,Farmer,120000,Medium,36,27,24,13
+53,Artist,180000,Medium,11,26,32,31
+27,Farmer,195000,Low,33,25,11,31
+46,Software Developer,130000,Low,22,24,23,31
+33,Doctor,145000,Low,10,31,18,41
+25,Private Job,125000,High,14,53,17,16
+60,Teacher,55000,Medium,36,12,12,40
+38,Artist,170000,High,66,14,10,10
+57,Private Job,175000,Low,20,17,25,38
+44,Farmer,170000,Medium,19,14,33,34
+54,Farmer,120000,Medium,25,17,27,31
+57,Farmer,155000,High,23,31,33,13
+52,Artist,190000,Low,31,28,18,23
+54,Artist,150000,Low,12,22,29,37
+60,Artist,170000,Medium,32,20,13,35
+60,Teacher,175000,Low,37,24,19,20
+39,Teacher,115000,Medium,18,27,43,12
+48,Artist,60000,Low,27,20,26,27
+58,Private Job,145000,Medium,16,31,21,32
+58,Software Developer,30000,Medium,10,10,27,53
+38,Farmer,160000,Low,30,11,25,34
+53,Doctor,65000,Low,38,23,13,26
+49,Doctor,110000,High,50,24,10,16
+37,Doctor,160000,High,10,25,55,10
+58,Farmer,120000,Low,37,25,14,24
+47,Private Job,185000,High,17,19,37,27
+20,Student,15000,High,45,32,11,12
+45,Artist,105000,Medium,33,12,45,10
+40,Doctor,70000,Low,34,28,19,19
+51,Teacher,100000,Low,13,15,34,38
+58,Artist,65000,Medium,13,24,36,27
+32,Doctor,10000,Low,40,24,16,20
+27,Artist,175000,Medium,12,32,35,21
+45,Farmer,135000,Low,32,29,15,24
+48,Artist,20000,Low,20,29,21,30
+24,Teacher,120000,Low,20,18,18,44
+53,Private Job,90000,Medium,34,28,23,15
+45,Doctor,105000,Medium,19,25,12,44
+19,Student,15000,High,66,10,12,12
+54,Artist,75000,Low,22,24,13,41
+56,Farmer,30000,Low,33,28,12,27
+59,Artist,85000,Medium,34,10,30,26
+53,Private Job,160000,Medium,30,25,13,32
+25,Farmer,175000,High,16,13,27,44
+58,Teacher,50000,High,13,38,23,26
+43,Software Developer,60000,High,55,18,14,13
+27,Farmer,190000,Medium,12,38,18,32
+45,Software Developer,170000,High,22,38,18,22
+44,Software Developer,175000,High,17,39,18,26
+58,Artist,95000,Low,34,19,17,30
+60,Artist,40000,High,64,16,10,10
+59,Artist,165000,Medium,37,25,16,22
+52,Farmer,45000,Medium,10,28,15,47
+51,Doctor,125000,Low,23,32,12,33
+28,Private Job,15000,High,45,29,10,16
+24,Farmer,150000,Low,16,18,14,52
+29,Software Developer,140000,Low,39,14,12,35
+23,Doctor,60000,Medium,29,28,19,24
+47,Artist,20000,Low,19,29,20,32
+51,Private Job,120000,Medium,26,20,32,22
+47,Farmer,20000,Low,35,27,11,27
+42,Software Developer,110000,Low,31,25,16,28
+47,Farmer,45000,Medium,17,34,13,36
+55,Teacher,25000,Medium,16,21,37,26
+56,Teacher,25000,Medium,14,22,27,37
+25,Artist,195000,High,17,17,54,12
+60,Farmer,130000,Medium,27,22,18,33
+25,Teacher,65000,Low,40,25,13,22
+56,Artist,165000,High,28,44,10,18
+26,Farmer,25000,Medium,24,13,44,19
+53,Private Job,185000,High,37,24,22,17
+46,Farmer,75000,High,32,34,17,17
+21,Student,15000,Medium,26,17,41,16
+47,Artist,55000,Medium,33,18,25,24
+50,Doctor,80000,Low,37,12,11,40
+37,Farmer,110000,High,62,14,10,14
+47,Farmer,70000,Medium,12,17,55,16
+59,Teacher,125000,Medium,21,29,39,11
+53,Software Developer,50000,Low,40,16,19,25
+57,Doctor,90000,High,53,21,16,10
+45,Doctor,25000,Medium,36,14,10,40
+19,Student,10000,Low,14,12,11,63
+46,Private Job,25000,Low,21,14,18,47
+57,Farmer,40000,High,59,20,10,11
+19,Student,5000,High,62,10,14,14
+43,Doctor,125000,Medium,38,11,15,36
+24,Artist,50000,High,62,16,11,11
+25,Private Job,155000,High,49,20,12,19
+20,Student,5000,Medium,33,18,11,38
+47,Farmer,200000,Low,18,28,25,29
+38,Farmer,155000,Low,37,16,21,26
+40,Private Job,15000,High,65,15,10,10
+31,Private Job,190000,High,58,16,13,13
+46,Teacher,20000,High,35,12,33,20
+27,Teacher,160000,Low,16,16,14,54
+21,Student,10000,Low,20,30,24,26
+26,Doctor,115000,Medium,39,14,13,34
+34,Software Developer,60000,High,43,18,11,28
+58,Private Job,60000,High,15,46,15,24
+22,Farmer,35000,Medium,39,24,14,23
+44,Teacher,160000,Medium,11,22,41,26
+59,Software Developer,60000,Medium,25,16,27,32
+19,Student,5000,Low,14,37,23,26
+22,Artist,10000,High,19,43,13,25
+39,Farmer,155000,High,21,45,21,13
+29,Farmer,180000,Medium,33,12,13,42
+29,Software Developer,60000,Low,20,18,28,34
+24,Farmer,55000,High,70,10,10,10
+33,Private Job,185000,Low,31,18,14,37
+58,Teacher,90000,High,53,25,10,12
+51,Software Developer,165000,Medium,39,19,14,28
+18,Student,10000,Low,13,34,17,36
+22,Artist,80000,Low,40,11,10,39
+57,Artist,40000,Medium,28,28,33,11
+24,Doctor,35000,Medium,21,28,11,40
+42,Software Developer,145000,Medium,36,15,29,20
+52,Software Developer,110000,Low,28,21,15,36
+47,Teacher,55000,Medium,13,20,48,19
+55,Software Developer,95000,Low,33,22,10,35
+56,Doctor,35000,High,55,12,22,11
+31,Artist,30000,Medium,28,29,31,12
+39,Artist,100000,Medium,36,17,36,11
+46,Doctor,175000,Low,13,37,21,29
+59,Private Job,60000,High,65,10,11,14
+43,Farmer,175000,Low,29,26,16,29
+19,Student,5000,Medium,29,20,32,19
+28,Artist,40000,Medium,36,18,30,16
+24,Private Job,10000,Medium,25,24,20,31
+30,Farmer,70000,Low,17,14,31,38
+55,Farmer,10000,High,32,23,20,25
+24,Doctor,30000,Low,13,21,17,49
+36,Teacher,20000,High,63,16,10,11
+51,Doctor,85000,Low,16,10,29,45
+58,Software Developer,85000,High,44,35,10,11
+42,Farmer,160000,Medium,20,11,10,59
+31,Artist,145000,High,20,55,15,10
+56,Software Developer,150000,Low,31,17,25,27
+29,Artist,145000,Medium,26,10,40,24
+26,Farmer,165000,High,66,12,11,11
+55,Software Developer,190000,High,37,26,15,22
+60,Teacher,25000,Low,38,11,14,37
+41,Artist,130000,Medium,15,17,17,51
+56,Doctor,100000,High,65,12,11,12
+33,Teacher,20000,Medium,14,18,16,52
+56,Teacher,185000,Medium,15,18,16,51
+26,Artist,40000,High,19,42,14,25
+48,Teacher,185000,Low,26,18,28,28
+37,Private Job,150000,Low,33,22,17,28
+44,Teacher,195000,Low,21,21,17,41
+28,Farmer,55000,High,27,22,35,16
+50,Teacher,155000,High,55,22,10,13
+18,Student,5000,Low,22,28,10,40
+18,Student,10000,Low,30,22,15,33
+29,Private Job,50000,Low,22,28,24,26
+32,Software Developer,185000,Low,35,27,19,19
+60,Doctor,50000,Medium,10,31,21,38
+43,Teacher,195000,Low,36,19,21,24
+54,Software Developer,195000,Low,29,25,13,33
+57,Artist,95000,Low,11,24,26,39
+33,Private Job,70000,High,49,20,16,15
+36,Software Developer,140000,Medium,22,25,23,30
+38,Software Developer,160000,High,23,42,12,23
+20,Student,5000,High,23,12,28,37
+21,Student,15000,High,63,14,10,13
+51,Farmer,190000,Medium,19,10,23,48
+43,Farmer,75000,High,10,31,44,15
+30,Farmer,45000,Medium,20,18,19,43
+31,Private Job,130000,Low,11,21,22,46
+43,Teacher,40000,High,39,18,21,22
+50,Software Developer,110000,Medium,17,16,40,27
+31,Artist,145000,Low,28,14,13,45
+38,Private Job,185000,Low,39,15,15,31
+23,Software Developer,45000,Medium,31,21,20,28
+26,Private Job,125000,Medium,35,15,28,22
+26,Teacher,150000,Low,35,26,10,29
+47,Software Developer,110000,Medium,33,27,18,22
+31,Doctor,135000,Medium,29,24,37,10
+27,Software Developer,175000,High,35,38,10,17
+37,Software Developer,90000,Medium,10,15,39,36
+54,Doctor,105000,High,70,10,10,10
+19,Student,5000,High,66,11,12,11
+30,Teacher,100000,Medium,14,10,61,15
+29,Teacher,55000,High,59,10,11,20
+41,Artist,165000,Medium,15,28,16,41
+34,Farmer,70000,High,29,29,17,25
+35,Farmer,125000,Low,18,30,12,40
+19,Student,5000,High,18,39,16,27
+23,Teacher,50000,Low,34,13,18,35
+33,Teacher,190000,Low,15,15,23,47
+42,Doctor,200000,High,35,33,13,19
+56,Teacher,40000,Low,32,22,15,31
+38,Private Job,25000,High,67,10,12,11
+59,Teacher,115000,Medium,37,15,23,25
+46,Artist,120000,High,29,18,35,18
+33,Doctor,65000,High,30,27,16,27
+43,Teacher,145000,Medium,40,17,29,14
+52,Software Developer,175000,High,45,18,15,22
+25,Farmer,85000,High,39,35,14,12
+31,Doctor,170000,Medium,13,12,31,44
+42,Teacher,30000,Low,29,25,22,24
+45,Private Job,85000,High,68,10,12,10
+46,Private Job,60000,High,26,23,24,27
+21,Student,5000,High,25,41,15,19
+21,Student,15000,Medium,26,11,33,30
+25,Software Developer,145000,High,28,25,10,37
+37,Teacher,110000,High,13,66,10,11
+29,Doctor,65000,Low,26,22,18,34
+52,Software Developer,145000,Medium,34,11,27,28
+35,Artist,155000,Low,16,21,13,50
+45,Farmer,40000,Medium,16,13,50,21
+35,Private Job,40000,Low,40,20,15,25
+31,Software Developer,80000,Low,18,19,15,48
+41,Private Job,170000,Medium,24,20,30,26
+20,Student,10000,Low,39,12,10,39
+40,Artist,190000,Medium,37,12,40,11
+60,Farmer,140000,Medium,20,29,10,41
+50,Private Job,95000,High,23,57,10,10
+44,Private Job,70000,High,27,34,21,18
+51,Private Job,35000,High,48,21,16,15
+60,Teacher,40000,High,59,10,17,14
+54,Software Developer,90000,Medium,35,12,20,33
+23,Artist,95000,Medium,37,24,28,11
+49,Teacher,145000,Low,11,17,16,56
+20,Student,15000,High,19,51,14,16
+54,Teacher,145000,Medium,40,25,18,17
+30,Private Job,135000,Low,20,29,20,31
+45,Artist,95000,Low,30,14,15,41
+18,Student,10000,Low,21,16,17,46
+41,Artist,10000,High,32,44,11,13
+33,Doctor,175000,High,59,19,12,10
+33,Artist,25000,Low,34,15,21,30
+24,Farmer,55000,Low,37,13,24,26
+30,Private Job,160000,High,41,19,24,16
+30,Artist,85000,Medium,12,31,29,28
+30,Doctor,145000,Low,40,15,21,24
+30,Artist,45000,Medium,17,18,51,14
+60,Artist,125000,Low,35,21,18,26
+20,Student,10000,Medium,32,28,24,16
+32,Software Developer,140000,Low,40,24,12,24
+40,Software Developer,160000,Low,40,25,10,25
+28,Artist,120000,High,13,34,13,40
+54,Private Job,165000,High,33,35,22,10
+21,Student,10000,High,35,10,12,43
+34,Artist,115000,Low,24,31,12,33
+36,Artist,55000,High,11,29,15,45
+58,Private Job,25000,Low,17,12,20,51
+37,Doctor,150000,Low,35,22,10,33
+22,Farmer,80000,Medium,27,19,25,29
+18,Student,5000,High,11,46,25,18
+33,Teacher,150000,Medium,32,24,24,20
+41,Teacher,175000,Low,34,28,17,21
+58,Doctor,155000,Medium,13,31,22,34
+34,Software Developer,145000,Low,39,19,16,26
+20,Student,10000,Low,33,20,22,25
+20,Student,15000,Low,20,24,23,33
+45,Teacher,75000,Medium,25,11,39,25
+39,Farmer,125000,Low,21,15,32,32
+57,Artist,25000,Medium,36,23,24,17
+53,Farmer,25000,Low,22,24,21,33
+39,Software Developer,35000,Medium,25,14,45,16
+50,Private Job,110000,High,64,12,14,10
+36,Teacher,110000,Low,30,14,13,43
+21,Student,10000,High,36,25,29,10
+38,Farmer,15000,Medium,14,36,16,34
+29,Private Job,35000,Low,28,23,21,28
+18,Student,10000,Low,32,18,24,26
+47,Doctor,150000,Low,28,25,18,29
+45,Private Job,80000,Medium,27,20,19,34
+51,Artist,15000,Medium,25,16,49,10
+44,Farmer,150000,High,24,22,40,14
+38,Private Job,65000,Low,32,29,12,27
+40,Doctor,130000,Low,24,12,31,33
+33,Private Job,10000,Low,25,14,13,48
+21,Student,5000,Medium,20,27,13,40
+48,Private Job,170000,Low,27,15,24,34
+49,Software Developer,175000,Medium,34,23,27,16
+48,Farmer,160000,High,38,29,20,13
+34,Artist,75000,Medium,40,15,16,29
+25,Teacher,145000,High,26,43,13,18
+48,Software Developer,45000,High,32,39,18,11
+30,Artist,110000,Medium,26,21,43,10
+28,Farmer,155000,Low,24,18,18,40
+32,Software Developer,195000,High,13,50,11,26
+23,Software Developer,175000,High,69,10,10,11
+49,Software Developer,75000,High,17,31,35,17
+34,Private Job,140000,Low,15,11,34,40
+20,Student,15000,Medium,23,13,13,51
+33,Farmer,160000,Low,33,22,10,35
+23,Private Job,110000,Medium,35,16,26,23
+51,Software Developer,100000,Low,12,19,34,35
+36,Teacher,140000,High,17,11,14,58
+60,Software Developer,150000,Low,11,21,10,58
+23,Software Developer,80000,Low,40,11,20,29
+58,Farmer,40000,Medium,28,15,30,27
+33,Artist,155000,Medium,14,26,16,44
+25,Farmer,65000,Low,23,13,32,32
+46,Artist,35000,Low,36,17,13,34
+22,Artist,60000,Low,17,35,22,26
+38,Doctor,115000,Low,11,26,10,53
+54,Artist,115000,Low,23,30,11,36
+40,Doctor,85000,High,41,24,20,15
+28,Private Job,140000,Low,29,14,14,43
+33,Software Developer,50000,Low,20,22,14,44
+47,Teacher,35000,Medium,36,19,35,10
+36,Farmer,175000,Low,16,27,25,32
+20,Student,5000,Medium,25,17,30,28
+19,Student,5000,Low,30,21,13,36
+48,Private Job,90000,Medium,24,24,24,28
+37,Teacher,40000,High,46,18,20,16
+54,Doctor,90000,Low,26,30,16,28
+20,Student,5000,Low,31,25,14,30
+20,Student,15000,High,65,14,11,10
+31,Private Job,35000,High,27,46,10,17
+59,Doctor,195000,Low,24,20,16,40
+28,Teacher,160000,Medium,14,21,38,27
+54,Teacher,15000,Low,24,22,21,33
+45,Doctor,145000,Medium,14,26,30,30
+32,Farmer,85000,High,38,13,19,30
+21,Student,15000,Low,25,32,10,33
+57,Artist,145000,Medium,12,19,57,12
+27,Software Developer,175000,Medium,34,12,33,21
+50,Private Job,75000,High,63,10,12,15
+54,Private Job,70000,Medium,17,21,52,10
+55,Teacher,190000,High,58,22,10,10
+50,Farmer,140000,Medium,27,17,46,10
+32,Teacher,150000,High,38,30,13,19
+37,Doctor,45000,High,34,24,14,28
+43,Artist,150000,Low,36,12,11,41
+60,Software Developer,165000,Low,11,14,33,42
+20,Student,5000,Medium,26,27,27,20
+58,Farmer,120000,Medium,30,18,15,37
+24,Software Developer,150000,Low,16,31,24,29
+47,Doctor,160000,Low,15,11,11,63
+53,Software Developer,150000,Medium,19,17,30,34
+49,Doctor,140000,Medium,26,26,20,28
+47,Private Job,70000,Medium,22,16,51,11
+50,Artist,180000,Medium,13,33,22,32
+28,Private Job,135000,Low,13,30,15,42
+35,Teacher,75000,High,52,13,10,25
+29,Private Job,200000,Medium,38,25,11,26
+37,Artist,70000,High,70,10,10,10
+27,Software Developer,130000,Low,27,16,15,42
+21,Student,10000,Low,12,24,30,34
+48,Farmer,10000,High,43,16,26,15
+33,Farmer,80000,Low,40,15,17,28
+38,Software Developer,20000,High,51,18,12,19
+54,Artist,110000,High,12,17,11,60
+44,Teacher,70000,High,22,42,18,18
+20,Student,15000,Medium,38,12,13,37
+57,Private Job,15000,Medium,29,30,23,18
+37,Artist,55000,Low,30,20,21,29
+31,Farmer,190000,Medium,12,31,43,14
+47,Teacher,85000,High,51,14,16,19
+28,Artist,55000,Medium,31,21,14,34
+35,Private Job,85000,Medium,15,24,14,47
+43,Artist,170000,Low,27,14,21,38
+51,Software Developer,60000,High,24,32,29,15
+38,Teacher,150000,Medium,14,20,21,45
+49,Software Developer,60000,Medium,14,34,23,29
+50,Software Developer,20000,Medium,33,17,33,17
+58,Private Job,195000,Medium,21,33,18,28
+26,Private Job,170000,Low,11,29,30,30
+29,Private Job,100000,Medium,38,10,30,22
+52,Doctor,30000,High,32,21,37,10
+29,Artist,65000,Low,19,26,23,32
+51,Doctor,25000,Low,40,22,11,27
+44,Teacher,10000,Low,10,30,20,40
+36,Software Developer,30000,Medium,22,28,13,37
+54,Farmer,115000,Low,19,31,21,29
+44,Private Job,165000,Medium,38,15,34,13
+57,Teacher,120000,Low,22,30,17,31
+39,Doctor,75000,Low,32,25,12,31
+27,Software Developer,135000,Low,28,14,18,40
+31,Doctor,40000,Low,26,30,22,22
+40,Artist,15000,High,47,27,11,15
+35,Doctor,45000,Medium,22,18,22,38
+44,Private Job,120000,High,42,16,26,16
+47,Doctor,95000,Low,16,17,26,41
+45,Teacher,85000,High,17,31,37,15
+55,Doctor,140000,Low,17,36,14,33
+48,Doctor,40000,High,42,31,17,10
+23,Farmer,175000,Medium,18,22,44,16
+34,Teacher,115000,Low,27,28,20,25
+45,Farmer,190000,Medium,40,25,10,25
+32,Artist,65000,High,22,57,10,11
+41,Private Job,90000,Low,24,25,11,40
+23,Private Job,195000,Medium,12,15,40,33
+26,Doctor,175000,Medium,26,11,30,33
+39,Software Developer,195000,Low,25,29,21,25
+43,Private Job,190000,High,50,28,12,10
+28,Teacher,45000,Low,33,11,25,31
+40,Teacher,95000,High,36,44,10,10
+20,Student,5000,Low,40,16,18,26
+36,Farmer,185000,Medium,16,20,14,50
+47,Doctor,135000,High,60,20,10,10
+22,Artist,150000,Low,34,23,13,30
+38,Software Developer,65000,Medium,11,39,19,31
+40,Doctor,55000,Low,28,30,18,24
+37,Teacher,105000,Medium,23,12,25,40
+33,Teacher,100000,Low,34,12,15,39
+49,Farmer,170000,Low,11,14,16,59
+35,Farmer,155000,Low,22,21,10,47
+38,Farmer,110000,High,49,21,19,11
+29,Private Job,80000,Medium,30,21,18,31
+44,Artist,140000,High,51,26,11,12
+38,Teacher,105000,Medium,10,26,10,54
+23,Doctor,100000,Medium,36,27,26,11
+33,Artist,15000,Medium,14,13,31,42
+40,Teacher,160000,Low,32,23,20,25
+33,Farmer,105000,Low,17,19,31,33
+32,Artist,45000,Medium,27,13,25,35
+41,Farmer,10000,Low,16,19,10,55
+38,Artist,150000,Medium,33,16,19,32
+49,Software Developer,15000,High,56,16,13,15
+19,Student,5000,Medium,30,14,20,36
